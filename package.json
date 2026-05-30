@@ -1,0 +1,25 @@
+{
+  "name": "tradepilot-automation-suite",
+  "version": "1.0.0",
+  "description": "Production-grade B2B export trade automation platform for textile and commodity trading",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "db:migrate": "cd packages/backend && prisma migrate deploy",
+    "db:seed": "cd packages/backend && prisma db seed",
+    "db:studio": "cd packages/backend && prisma studio"
+  },
+  "workspaces": [
+    "packages/frontend",
+    "packages/backend",
+    "packages/shared"
+  ],
+  "devDependencies": {
+    "turbo": "^1.10.16",
+    "typescript": "^5.3.3"
+  }
+}
